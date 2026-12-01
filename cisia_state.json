@@ -33,20 +33,20 @@
       "is_available": false
     },
     {
-      "id": "0ec39cb43d",
-      "key": "CENT@HOME | Università Ca' Foscari Venezia | VENETO | VENEZIA | 11/12/2026 | AVAILABLE SEATS | 17/12/2026",
+      "id": "a85de8135d",
+      "key": "CENT@HOME | Università Ca' Foscari Venezia | VENETO | VENEZIA | 11/12/2026 | --- | NOT LONGER AVAILABLE | 17/12/2026",
       "cells": [
         "CENT@HOME",
         "Università Ca' Foscari Venezia",
         "VENETO",
         "VENEZIA",
         "11/12/2026",
-        "127",
-        "AVAILABLE SEATS",
+        "---",
+        "NOT LONGER AVAILABLE",
         "17/12/2026"
       ],
-      "text": "CENT@HOME | Università Ca' Foscari Venezia | VENETO | VENEZIA | 11/12/2026 | 127 | AVAILABLE SEATS | 17/12/2026",
-      "is_available": true
+      "text": "CENT@HOME | Università Ca' Foscari Venezia | VENETO | VENEZIA | 11/12/2026 | --- | NOT LONGER AVAILABLE | 17/12/2026",
+      "is_available": false
     },
     {
       "id": "f289e11ac9",
@@ -65,5 +65,5 @@
       "is_available": false
     }
   ],
-  "last_check": "01.12.2026 12:55 UTC"
+  "last_check": "01.12.2026 15:05 UTC"
 }
