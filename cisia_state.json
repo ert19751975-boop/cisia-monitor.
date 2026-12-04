@@ -33,6 +33,22 @@
       "is_available": false
     },
     {
+      "id": "ba17597b68",
+      "key": "CENT@HOME | Università degli studi di Padova | VENETO | PADOVA | 11/12/2026 | --- | NOT LONGER AVAILABLE | 17/12/2026",
+      "cells": [
+        "CENT@HOME",
+        "Università degli studi di Padova",
+        "VENETO",
+        "PADOVA",
+        "11/12/2026",
+        "---",
+        "NOT LONGER AVAILABLE",
+        "17/12/2026"
+      ],
+      "text": "CENT@HOME | Università degli studi di Padova | VENETO | PADOVA | 11/12/2026 | --- | NOT LONGER AVAILABLE | 17/12/2026",
+      "is_available": false
+    },
+    {
       "id": "a85de8135d",
       "key": "CENT@HOME | Università Ca' Foscari Venezia | VENETO | VENEZIA | 11/12/2026 | --- | NOT LONGER AVAILABLE | 17/12/2026",
       "cells": [
@@ -65,5 +81,5 @@
       "is_available": false
     }
   ],
-  "last_check": "04.12.2026 12:55 UTC"
+  "last_check": "04.12.2026 14:16 UTC"
 }
