@@ -1,67 +1,67 @@
 {
   "rows": [
     {
-      "id": "620f89b957",
-      "key": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 11/12/2026 | --- | NOT LONGER AVAILABLE | 17/12/2026",
+      "id": "adc62fd3ba",
+      "key": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 11/12/2026 | 0 | BOOKINGS CLOSED | 17/12/2026",
       "cells": [
         "CENT@HOME",
         "Sapienza Università di Roma",
         "LAZIO",
         "ROMA",
         "11/12/2026",
-        "---",
-        "NOT LONGER AVAILABLE",
+        "0",
+        "BOOKINGS CLOSED",
         "17/12/2026"
       ],
-      "text": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 11/12/2026 | --- | NOT LONGER AVAILABLE | 17/12/2026",
+      "text": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 11/12/2026 | 0 | BOOKINGS CLOSED | 17/12/2026",
       "is_available": false
     },
     {
-      "id": "953b9da612",
-      "key": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 11/12/2026 | --- | NOT LONGER AVAILABLE | 17/12/2026",
+      "id": "02ac4a031d",
+      "key": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 11/12/2026 | 0 | BOOKINGS CLOSED | 17/12/2026",
       "cells": [
         "CENT@HOME",
         "Politecnico di Milano",
         "LOMBARDIA",
         "MILANO",
         "11/12/2026",
-        "---",
-        "NOT LONGER AVAILABLE",
+        "0",
+        "BOOKINGS CLOSED",
         "17/12/2026"
       ],
-      "text": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 11/12/2026 | --- | NOT LONGER AVAILABLE | 17/12/2026",
+      "text": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 11/12/2026 | 0 | BOOKINGS CLOSED | 17/12/2026",
       "is_available": false
     },
     {
-      "id": "ba17597b68",
-      "key": "CENT@HOME | Università degli studi di Padova | VENETO | PADOVA | 11/12/2026 | --- | NOT LONGER AVAILABLE | 17/12/2026",
+      "id": "1ce4067536",
+      "key": "CENT@HOME | Università degli studi di Padova | VENETO | PADOVA | 11/12/2026 | 0 | BOOKINGS CLOSED | 17/12/2026",
       "cells": [
         "CENT@HOME",
         "Università degli studi di Padova",
         "VENETO",
         "PADOVA",
         "11/12/2026",
-        "---",
-        "NOT LONGER AVAILABLE",
+        "0",
+        "BOOKINGS CLOSED",
         "17/12/2026"
       ],
-      "text": "CENT@HOME | Università degli studi di Padova | VENETO | PADOVA | 11/12/2026 | --- | NOT LONGER AVAILABLE | 17/12/2026",
+      "text": "CENT@HOME | Università degli studi di Padova | VENETO | PADOVA | 11/12/2026 | 0 | BOOKINGS CLOSED | 17/12/2026",
       "is_available": false
     },
     {
-      "id": "a85de8135d",
-      "key": "CENT@HOME | Università Ca' Foscari Venezia | VENETO | VENEZIA | 11/12/2026 | --- | NOT LONGER AVAILABLE | 17/12/2026",
+      "id": "77879386da",
+      "key": "CENT@HOME | Università Ca' Foscari Venezia | VENETO | VENEZIA | 11/12/2026 | 0 | BOOKINGS CLOSED | 17/12/2026",
       "cells": [
         "CENT@HOME",
         "Università Ca' Foscari Venezia",
         "VENETO",
         "VENEZIA",
         "11/12/2026",
-        "---",
-        "NOT LONGER AVAILABLE",
+        "0",
+        "BOOKINGS CLOSED",
         "17/12/2026"
       ],
-      "text": "CENT@HOME | Università Ca' Foscari Venezia | VENETO | VENEZIA | 11/12/2026 | --- | NOT LONGER AVAILABLE | 17/12/2026",
+      "text": "CENT@HOME | Università Ca' Foscari Venezia | VENETO | VENEZIA | 11/12/2026 | 0 | BOOKINGS CLOSED | 17/12/2026",
       "is_available": false
     },
     {
@@ -81,5 +81,5 @@
       "is_available": false
     }
   ],
-  "last_check": "11.12.2026 12:00 UTC"
+  "last_check": "11.12.2026 13:38 UTC"
 }
