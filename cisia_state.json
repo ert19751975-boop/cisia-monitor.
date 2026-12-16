@@ -79,7 +79,23 @@
       ],
       "text": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
       "is_available": false
+    },
+    {
+      "id": "0417be1e2f",
+      "key": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 06/01/2027 | AVAILABLE SEATS | 12/01/2027",
+      "cells": [
+        "CENT@HOME",
+        "Politecnico di Milano",
+        "LOMBARDIA",
+        "MILANO",
+        "06/01/2027",
+        "43",
+        "AVAILABLE SEATS",
+        "12/01/2027"
+      ],
+      "text": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 06/01/2027 | 43 | AVAILABLE SEATS | 12/01/2027",
+      "is_available": true
     }
   ],
-  "last_check": "16.12.2026 09:39 UTC"
+  "last_check": "16.12.2026 10:31 UTC"
 }
