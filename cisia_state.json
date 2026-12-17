@@ -17,19 +17,19 @@
       "is_available": false
     },
     {
-      "id": "3f6082a485",
-      "key": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 11/12/2026 | 13 | BOOKINGS CLOSED | 17/12/2026",
+      "id": "3254562d2e",
+      "key": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 11/12/2026 | 23 | BOOKINGS CLOSED | 17/12/2026",
       "cells": [
         "CENT@HOME",
         "Politecnico di Milano",
         "LOMBARDIA",
         "MILANO",
         "11/12/2026",
-        "13",
+        "23",
         "BOOKINGS CLOSED",
         "17/12/2026"
       ],
-      "text": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 11/12/2026 | 13 | BOOKINGS CLOSED | 17/12/2026",
+      "text": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 11/12/2026 | 23 | BOOKINGS CLOSED | 17/12/2026",
       "is_available": false
     },
     {
@@ -97,5 +97,5 @@
       "is_available": false
     }
   ],
-  "last_check": "17.12.2026 17:52 UTC"
+  "last_check": "17.12.2026 18:30 UTC"
 }
