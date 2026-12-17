@@ -65,20 +65,20 @@
       "is_available": false
     },
     {
-      "id": "ff0590c7d5",
-      "key": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 06/01/2027 | AVAILABLE SEATS | 12/01/2027",
+      "id": "f289e11ac9",
+      "key": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
       "cells": [
         "CENT@HOME",
         "Sapienza Università di Roma",
         "LAZIO",
         "ROMA",
         "06/01/2027",
-        "96",
-        "AVAILABLE SEATS",
+        "---",
+        "NOT LONGER AVAILABLE",
         "12/01/2027"
       ],
-      "text": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 06/01/2027 | 96 | AVAILABLE SEATS | 12/01/2027",
-      "is_available": true
+      "text": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
+      "is_available": false
     },
     {
       "id": "a0d64f3585",
@@ -97,5 +97,5 @@
       "is_available": false
     }
   ],
-  "last_check": "17.12.2026 10:55 UTC"
+  "last_check": "17.12.2026 11:34 UTC"
 }
