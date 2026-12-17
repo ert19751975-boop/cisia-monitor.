@@ -1,19 +1,19 @@
 {
   "rows": [
     {
-      "id": "1e91744763",
-      "key": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 11/12/2026 | 5 | BOOKINGS CLOSED | 17/12/2026",
+      "id": "f2b85613cd",
+      "key": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 11/12/2026 | 8 | BOOKINGS CLOSED | 17/12/2026",
       "cells": [
         "CENT@HOME",
         "Sapienza Università di Roma",
         "LAZIO",
         "ROMA",
         "11/12/2026",
-        "5",
+        "8",
         "BOOKINGS CLOSED",
         "17/12/2026"
       ],
-      "text": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 11/12/2026 | 5 | BOOKINGS CLOSED | 17/12/2026",
+      "text": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 11/12/2026 | 8 | BOOKINGS CLOSED | 17/12/2026",
       "is_available": false
     },
     {
@@ -97,5 +97,5 @@
       "is_available": false
     }
   ],
-  "last_check": "17.12.2026 16:26 UTC"
+  "last_check": "17.12.2026 17:13 UTC"
 }
