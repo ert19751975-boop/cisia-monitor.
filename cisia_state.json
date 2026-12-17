@@ -1,35 +1,35 @@
 {
   "rows": [
     {
-      "id": "f2b85613cd",
-      "key": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 11/12/2026 | 8 | BOOKINGS CLOSED | 17/12/2026",
+      "id": "7345e34dbd",
+      "key": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 11/12/2026 | 9 | BOOKINGS CLOSED | 17/12/2026",
       "cells": [
         "CENT@HOME",
         "Sapienza Università di Roma",
         "LAZIO",
         "ROMA",
         "11/12/2026",
-        "8",
+        "9",
         "BOOKINGS CLOSED",
         "17/12/2026"
       ],
-      "text": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 11/12/2026 | 8 | BOOKINGS CLOSED | 17/12/2026",
+      "text": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 11/12/2026 | 9 | BOOKINGS CLOSED | 17/12/2026",
       "is_available": false
     },
     {
-      "id": "02ac4a031d",
-      "key": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 11/12/2026 | 0 | BOOKINGS CLOSED | 17/12/2026",
+      "id": "3f6082a485",
+      "key": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 11/12/2026 | 13 | BOOKINGS CLOSED | 17/12/2026",
       "cells": [
         "CENT@HOME",
         "Politecnico di Milano",
         "LOMBARDIA",
         "MILANO",
         "11/12/2026",
-        "0",
+        "13",
         "BOOKINGS CLOSED",
         "17/12/2026"
       ],
-      "text": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 11/12/2026 | 0 | BOOKINGS CLOSED | 17/12/2026",
+      "text": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 11/12/2026 | 13 | BOOKINGS CLOSED | 17/12/2026",
       "is_available": false
     },
     {
@@ -97,5 +97,5 @@
       "is_available": false
     }
   ],
-  "last_check": "17.12.2026 17:13 UTC"
+  "last_check": "17.12.2026 17:52 UTC"
 }
