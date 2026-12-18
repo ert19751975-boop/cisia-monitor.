@@ -31,7 +31,23 @@
       ],
       "text": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
       "is_available": false
+    },
+    {
+      "id": "18456be329",
+      "key": "CENT@HOME | Università degli studi di Brescia | LOMBARDIA | BRESCIA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
+      "cells": [
+        "CENT@HOME",
+        "Università degli studi di Brescia",
+        "LOMBARDIA",
+        "BRESCIA",
+        "06/01/2027",
+        "---",
+        "NOT LONGER AVAILABLE",
+        "12/01/2027"
+      ],
+      "text": "CENT@HOME | Università degli studi di Brescia | LOMBARDIA | BRESCIA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
+      "is_available": false
     }
   ],
-  "last_check": "18.12.2026 07:12 UTC"
+  "last_check": "18.12.2026 08:17 UTC"
 }
