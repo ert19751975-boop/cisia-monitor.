@@ -47,7 +47,23 @@
       ],
       "text": "CENT@HOME | Università degli studi di Brescia | LOMBARDIA | BRESCIA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
       "is_available": false
+    },
+    {
+      "id": "b341e89ecb",
+      "key": "CENT@HOME | Università Ca' Foscari Venezia | VENETO | VENEZIA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
+      "cells": [
+        "CENT@HOME",
+        "Università Ca' Foscari Venezia",
+        "VENETO",
+        "VENEZIA",
+        "06/01/2027",
+        "---",
+        "NOT LONGER AVAILABLE",
+        "12/01/2027"
+      ],
+      "text": "CENT@HOME | Università Ca' Foscari Venezia | VENETO | VENEZIA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
+      "is_available": false
     }
   ],
-  "last_check": "21.12.2026 09:17 UTC"
+  "last_check": "21.12.2026 19:14 UTC"
 }
