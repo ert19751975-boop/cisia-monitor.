@@ -17,8 +17,8 @@
       "is_available": false
     },
     {
-      "id": "a0d64f3585",
-      "key": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
+      "id": "7181a862ae",
+      "key": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 06/01/2027 | --- | NOT BOOKABLE | 12/01/2027",
       "cells": [
         "CENT@HOME",
         "Politecnico di Milano",
@@ -26,10 +26,26 @@
         "MILANO",
         "06/01/2027",
         "---",
+        "NOT BOOKABLE",
+        "12/01/2027"
+      ],
+      "text": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 06/01/2027 | --- | NOT BOOKABLE | 12/01/2027",
+      "is_available": false
+    },
+    {
+      "id": "ef1c81e452",
+      "key": "CENT@HOME | Università degli studi di Padova | VENETO | PADOVA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
+      "cells": [
+        "CENT@HOME",
+        "Università degli studi di Padova",
+        "VENETO",
+        "PADOVA",
+        "06/01/2027",
+        "---",
         "NOT LONGER AVAILABLE",
         "12/01/2027"
       ],
-      "text": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
+      "text": "CENT@HOME | Università degli studi di Padova | VENETO | PADOVA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
       "is_available": false
     },
     {
@@ -65,5 +81,5 @@
       "is_available": false
     }
   ],
-  "last_check": "22.12.2026 07:57 UTC"
+  "last_check": "22.12.2026 15:46 UTC"
 }
