@@ -1,101 +1,101 @@
 {
   "rows": [
     {
-      "id": "cdd9ec3d64",
-      "key": "CENT@HOME | Università degli studi della Campania | CAMPANIA | CASERTA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
+      "id": "f84eab452b",
+      "key": "CENT@HOME | Università degli studi della Campania | CAMPANIA | CASERTA | 07/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
       "cells": [
         "CENT@HOME",
         "Università degli studi della Campania",
         "CAMPANIA",
         "CASERTA",
-        "06/01/2027",
+        "07/01/2027",
         "---",
         "NOT LONGER AVAILABLE",
         "12/01/2027"
       ],
-      "text": "CENT@HOME | Università degli studi della Campania | CAMPANIA | CASERTA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
+      "text": "CENT@HOME | Università degli studi della Campania | CAMPANIA | CASERTA | 07/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
       "is_available": false
     },
     {
-      "id": "f289e11ac9",
-      "key": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
+      "id": "c02042f810",
+      "key": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 07/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
       "cells": [
         "CENT@HOME",
         "Sapienza Università di Roma",
         "LAZIO",
         "ROMA",
-        "06/01/2027",
+        "07/01/2027",
         "---",
         "NOT LONGER AVAILABLE",
         "12/01/2027"
       ],
-      "text": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
+      "text": "CENT@HOME | Sapienza Università di Roma | LAZIO | ROMA | 07/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
       "is_available": false
     },
     {
-      "id": "7181a862ae",
-      "key": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 06/01/2027 | --- | NOT BOOKABLE | 12/01/2027",
+      "id": "bc44d2b7cb",
+      "key": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 07/01/2027 | --- | NOT BOOKABLE | 12/01/2027",
       "cells": [
         "CENT@HOME",
         "Politecnico di Milano",
         "LOMBARDIA",
         "MILANO",
-        "06/01/2027",
+        "07/01/2027",
         "---",
         "NOT BOOKABLE",
         "12/01/2027"
       ],
-      "text": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 06/01/2027 | --- | NOT BOOKABLE | 12/01/2027",
+      "text": "CENT@HOME | Politecnico di Milano | LOMBARDIA | MILANO | 07/01/2027 | --- | NOT BOOKABLE | 12/01/2027",
       "is_available": false
     },
     {
-      "id": "ef1c81e452",
-      "key": "CENT@HOME | Università degli studi di Padova | VENETO | PADOVA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
+      "id": "1d688adc3e",
+      "key": "CENT@HOME | Università degli studi di Padova | VENETO | PADOVA | 07/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
       "cells": [
         "CENT@HOME",
         "Università degli studi di Padova",
         "VENETO",
         "PADOVA",
-        "06/01/2027",
+        "07/01/2027",
         "---",
         "NOT LONGER AVAILABLE",
         "12/01/2027"
       ],
-      "text": "CENT@HOME | Università degli studi di Padova | VENETO | PADOVA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
+      "text": "CENT@HOME | Università degli studi di Padova | VENETO | PADOVA | 07/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
       "is_available": false
     },
     {
-      "id": "18456be329",
-      "key": "CENT@HOME | Università degli studi di Brescia | LOMBARDIA | BRESCIA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
+      "id": "2a35c2c228",
+      "key": "CENT@HOME | Università degli studi di Brescia | LOMBARDIA | BRESCIA | 07/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
       "cells": [
         "CENT@HOME",
         "Università degli studi di Brescia",
         "LOMBARDIA",
         "BRESCIA",
-        "06/01/2027",
+        "07/01/2027",
         "---",
         "NOT LONGER AVAILABLE",
         "12/01/2027"
       ],
-      "text": "CENT@HOME | Università degli studi di Brescia | LOMBARDIA | BRESCIA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
+      "text": "CENT@HOME | Università degli studi di Brescia | LOMBARDIA | BRESCIA | 07/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
       "is_available": false
     },
     {
-      "id": "b341e89ecb",
-      "key": "CENT@HOME | Università Ca' Foscari Venezia | VENETO | VENEZIA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
+      "id": "fc716a4e3d",
+      "key": "CENT@HOME | Università Ca' Foscari Venezia | VENETO | VENEZIA | 07/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
       "cells": [
         "CENT@HOME",
         "Università Ca' Foscari Venezia",
         "VENETO",
         "VENEZIA",
-        "06/01/2027",
+        "07/01/2027",
         "---",
         "NOT LONGER AVAILABLE",
         "12/01/2027"
       ],
-      "text": "CENT@HOME | Università Ca' Foscari Venezia | VENETO | VENEZIA | 06/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
+      "text": "CENT@HOME | Università Ca' Foscari Venezia | VENETO | VENEZIA | 07/01/2027 | --- | NOT LONGER AVAILABLE | 12/01/2027",
       "is_available": false
     }
   ],
-  "last_check": "31.12.2026 22:45 UTC"
+  "last_check": "01.01.2027 03:20 UTC"
 }
